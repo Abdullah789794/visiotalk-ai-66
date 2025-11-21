@@ -1,0 +1,8 @@
+{
+  "name": "VisioTalk AI",
+  "description": "Your complete AI-powered toolkit for content creation. Generate chat, images, speech, and video with VisioTalk AI, powered by Google Gemini.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
